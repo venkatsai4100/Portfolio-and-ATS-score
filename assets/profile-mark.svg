@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio profile mark</title>
+  <desc id="desc">A clean abstract profile mark with layered shapes and initials.</desc>
+  <rect width="640" height="640" fill="#f6f7f4"/>
+  <path d="M68 486c78-118 167-178 267-178 99 0 178 54 237 162v102H68z" fill="#113d35"/>
+  <circle cx="312" cy="220" r="112" fill="#d45a3f"/>
+  <path d="M191 217c25-81 78-122 159-122 66 0 114 28 143 84-31-18-68-28-111-28-84 0-148 22-191 66z" fill="#c88b2c"/>
+  <rect x="103" y="397" width="434" height="95" rx="8" fill="#ffffff" opacity=".94"/>
+  <text x="320" y="461" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="800" fill="#17211f">VSP</text>
+  <path d="M158 540h324" stroke="#d45a3f" stroke-width="14" stroke-linecap="round"/>
+</svg>
